@@ -2,6 +2,10 @@
 
 A group analysis examines long-term trends and species dynamics in French bird monitoring data. Start with the [analysis report](final-project/sections-2-3/Report.ipynb) and trace its inputs back to the cleaning pipeline. Companion notebooks cover estimation, uncertainty and hypothesis tests.
 
+## Check the probability examples
+
+After installing the requirements, run `python3 pj1-tp1/TP1.py`. This independent implementation replaces a failed download of an external grader. Run the companion notebook from `pj1-tp1/`. The final data examples use R datasets downloaded by statsmodels.
+
 ## What’s inside
 - **Random variables & MLE** — hand-rolled estimators on the `lifetimes.txt` dataset, Gaussian confidence intervals, and non-parametric estimation.
 - **Hypothesis testing lab** — z/t-tests, proportions, chi-squared, Fisher, Mann–Whitney, permutation tests, and multiple-comparison corrections (Bonferroni / Holm / BH).
@@ -20,7 +24,7 @@ jupyter lab
 lab1-random-variables/   Random variables, Gaussian CIs, MLE (+ lifetimes.txt sample data)
 lab2-hypothesis-testing/ Practical lab notebook + course README/material
 pj1-mle/                  MLE / random-variable notebooks (early PJ1)
-pj1-tp1/                  Kaggle-style TP1 notebook + TP1.py
+pj1-tp1/                  Probability notebook and local checks
 final-project/
   data-cleaning/          main.ipynb + indicator_functions.py
   sections-2-3/           main.ipynb + Report.ipynb + indicator_functions.py
