@@ -1,8 +1,8 @@
-# Statistical Inference Labs — MLE, CI & Hypothesis Testing
+# Statistical inference and French bird monitoring
 
-Notebook solutions for the **Applied Statistics** M1 course — random variables, Gaussian confidence intervals, maximum-likelihood estimation, hypothesis testing, and a group final project on cleaning + modelling an indicators dataset.
+A group analysis examines long-term trends and species dynamics in French bird monitoring data. Start with the [analysis report](final-project/sections-2-3/Report.ipynb) and trace its inputs back to the cleaning pipeline. Companion notebooks cover estimation, uncertainty and hypothesis tests.
 
-## Highlights
+## What’s inside
 - **Random variables & MLE** — hand-rolled estimators on the `lifetimes.txt` dataset, Gaussian confidence intervals, and non-parametric estimation.
 - **Hypothesis testing lab** — z/t-tests, proportions, chi-squared, Fisher, Mann–Whitney, permutation tests, and multiple-comparison corrections (Bonferroni / Holm / BH).
 - **Subject notebooks** — worked exercises on inference estimators, binary classification, and model fitting.
@@ -28,7 +28,6 @@ subjects/                 Worked exercise notebooks (easy/ subfolder)
 ```
 
 ## Notes
-- Coursework / lab exercises for the Applied Statistics M1 course at Université Paris-Saclay.
 - The final project was done in a small group; notebooks and helper code are committed as-is.
 - `pj1-tp1/` expects the `learntools` package (Kaggle Learn) which is not redistributed here; the notebook cells can still be read as solutions.
 - `lifetimes.txt` is a small sample dataset shipped with the lab.
