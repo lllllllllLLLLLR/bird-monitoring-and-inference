@@ -1,6 +1,22 @@
-# Statistical inference and French bird monitoring
+# Bird Monitoring and Statistical Inference
 
 A group analysis examines long-term trends and species dynamics in French bird monitoring data. Start with the [analysis report](final-project/sections-2-3/Report.ipynb) and trace its inputs back to the cleaning pipeline. Companion notebooks cover estimation, uncertainty and hypothesis tests.
+
+[Read the monitoring report](final-project/sections-2-3/Report.ipynb) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · Oct – Nov 2025 source files · GitHub, Oct 2026
+
+![Observed species richness by year with a fitted linear trend and confidence band.](docs/figures/richness.png)
+
+_Observed species richness by year with a fitted linear trend and confidence band._ [Notebook · cell 5](final-project/sections-2-3/main.ipynb)
+
+![The number of distinct observers also changes over time. Compare this with the species richness plot.](docs/figures/effort.png)
+
+_The number of distinct observers also changes over time. Compare this with the species richness plot._ [Notebook · cell 7](final-project/sections-2-3/main.ipynb)
+
+## What to check
+
+Changes in observation effort can mimic population growth. Compare years with the same site coverage and survey effort. Simulation coverage in the examples below is a separate statistical check.
+
+Read the monitoring report first. The seeded inference example runs independently of the original survey spreadsheets.
 
 ## Do nominal 95% intervals cover the true parameters?
 
