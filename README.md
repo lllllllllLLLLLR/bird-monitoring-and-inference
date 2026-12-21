@@ -6,6 +6,12 @@ A group analysis examines long-term trends and species dynamics in French bird m
 
 [Gaussian estimators](subjects/Inference%20Estimators.ipynb) samples independent normal observations in blocks. With 100 observations per trial and 10,000 trials, the Student t interval covered the population mean **95.11%** of the time. The chi-square interval covered the variance **95.16%** of the time. The notebook also compares the variance estimators and percentile bootstrap intervals. These are seeded simulations, separate from the bird monitoring analysis.
 
+## Reference experiments
+
+Nine worksheets under `lab1-random-variables` and `subjects` begin with a standalone seeded experiment followed by the original prompts as formatted text. Run from the repository root or the notebook folder. Two copies of the likelihood example use the same 20 observations from `lifetimes.txt`. A Weibull fit with location fixed at zero and scale fixed at one gives a shape of **2.259**. Changing the scale assumption changes the estimate.
+
+The remaining reference examples use simulated data for binomial counts, interval coverage, an exact one-sided Poisson test, classification, bias and variance, and bootstrap estimation. The bootstrap example uses a synthetic mixture in place of the unavailable galaxy data. These compact examples cover the main methods and leave the original worksheet questions visible for further exploration.
+
 ## Duration intervals
 
 The second half of [Gaussian confidence intervals](lab1-random-variables/Gaussian%20Confidence%20Intervals.ipynb) runs independently on seeded synthetic durations by default. To analyze an authorized CSV, set `NYC_TAXI_CSV` before starting Jupyter. The analysis reports invalid rows and constructs a Student t interval on log seconds, then exponentiates its endpoints. This estimates a geometric mean under independent lognormal observations. The first section uses the separate survey data.
@@ -36,7 +42,7 @@ pj1-tp1/                  Probability notebook and local checks
 final-project/
   data-cleaning/          main.ipynb + indicator_functions.py
   sections-2-3/           main.ipynb + Report.ipynb + indicator_functions.py
-subjects/                 Worked exercise notebooks (easy/ subfolder)
+subjects/                 Inference examples and archived prompts
 ```
 
 ## Notes
