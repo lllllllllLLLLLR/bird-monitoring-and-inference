@@ -2,6 +2,10 @@
 
 A group analysis examines long-term trends and species dynamics in French bird monitoring data. Start with the [analysis report](final-project/sections-2-3/Report.ipynb) and trace its inputs back to the cleaning pipeline. Companion notebooks cover estimation, uncertainty and hypothesis tests.
 
+## Duration intervals
+
+The second half of [Gaussian confidence intervals](lab1-random-variables/Gaussian%20Confidence%20Intervals.ipynb) runs independently on seeded synthetic durations by default. To analyze an authorized CSV, set `NYC_TAXI_CSV` before starting Jupyter. The analysis reports invalid rows and constructs a Student t interval on log seconds, then exponentiates its endpoints. This estimates a geometric mean under independent lognormal observations. The first section uses the separate survey data.
+
 ## Check the probability examples
 
 After installing the requirements, run `python3 pj1-tp1/TP1.py`. This independent implementation replaces a failed download of an external grader. Run the companion notebook from `pj1-tp1/`. The final data examples use R datasets downloaded by statsmodels.
