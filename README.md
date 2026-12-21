@@ -2,6 +2,10 @@
 
 A group analysis examines long-term trends and species dynamics in French bird monitoring data. Start with the [analysis report](final-project/sections-2-3/Report.ipynb) and trace its inputs back to the cleaning pipeline. Companion notebooks cover estimation, uncertainty and hypothesis tests.
 
+## Do nominal 95% intervals cover the true parameters?
+
+[Gaussian estimators](subjects/Inference%20Estimators.ipynb) samples independent normal observations in blocks. With 100 observations per trial and 10,000 trials, the Student t interval covered the population mean **95.11%** of the time. The chi-square interval covered the variance **95.16%** of the time. The notebook also compares the variance estimators and percentile bootstrap intervals. These are seeded simulations, separate from the bird monitoring analysis.
+
 ## Duration intervals
 
 The second half of [Gaussian confidence intervals](lab1-random-variables/Gaussian%20Confidence%20Intervals.ipynb) runs independently on seeded synthetic durations by default. To analyze an authorized CSV, set `NYC_TAXI_CSV` before starting Jupyter. The analysis reports invalid rows and constructs a Student t interval on log seconds, then exponentiates its endpoints. This estimates a geometric mean under independent lognormal observations. The first section uses the separate survey data.
